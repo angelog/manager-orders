@@ -1,0 +1,16 @@
+# binários
+/go-gin-api
+*.exe
+*.out
+
+# dependências baixadas
+/vendor/
+
+# configs sensíveis
+.env
+
+# caches
+*.log
+*.tmp
+.idea/
+.vscode/
